@@ -2,7 +2,7 @@
   <a href="https://mryofc.vercel.app">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-      <img src="assets/header-light.svg" alt="Yan Henridev — a young person who loves building things" width="900" />
+      <img src="assets/header-light.svg" alt="Yan Henridev, a young person who loves building things" width="900" />
     </picture>
   </a>
 </p>
@@ -25,9 +25,9 @@ yan; Yan Henridev; Yan Henrique; yanhenrique-dev; mryofc; wtv
 
 Just a young person who loves building things:
 
-- Developer from Brazil, building tools under **Ycorp**
-- I work mostly in Rust and TypeScript, with C++ / Qt when a desktop wants to feel native — plus HTML, CSS and a bit of Luau
-- Currently building **OpenScrcpy**, **WhatsPlus** and **KernelCode**: Android on the desktop, a native WhatsApp client, and a nicer face for OpenCode sessions
+- Developer from Brazil, building my stuff under **Ycorp**
+- Mostly Rust and TypeScript these days. I pick C++ / Qt when a desktop app needs to feel native, and I still write HTML, CSS and the occasional bit of Luau
+- Right now that's **OpenScrcpy** (Android on the desktop), **WhatsPlus** (a native WhatsApp client) and **KernelCode** (a proper GUI for OpenCode sessions on Linux)
 
 ### Toolbox
 
@@ -48,11 +48,11 @@ Just a young person who loves building things:
 
 #### [OpenScrcpy](https://github.com/yanhenrique-dev/OpenScrcpy)
 
-Android on your desktop: mirror the screen, use the phone as a webcam, open a virtual display, or route its microphone to your computer — built on scrcpy and adb in Rust with GPUI, with no webview, Node.js or TypeScript inside. Runs on Linux x86_64, macOS 11+ (universal) and Windows 10/11 x64.
+Android on your desktop. Mirror the screen, use the phone as a webcam, open a virtual display, or send its microphone to your PC. It's built on scrcpy and adb in Rust with GPUI, so there's no webview, Node.js or TypeScript inside. It works on Linux x86_64, macOS 11+ (universal) and Windows 10/11 x64.
 
-Device-aware options probe the connected phone's Android SDK, encoders and cameras, so impossible modes are disabled with a visible reason instead of failing mid-session. There's wireless pairing with history, HID/OTG keyboard and mouse (including a control-only Pure HID mode), a Linux virtual microphone with optional RNNoise filtering for OBS or Discord, mirror-audio routing, drag-and-drop APK installs, tray and notifications, one-click verified adb/scrcpy setup and signed AppImage updates. Localized in eight languages.
+Before you connect, it checks the phone's Android version, encoders and cameras, so modes the device can't do are disabled with a reason instead of breaking halfway through. Wireless pairing keeps a history, keyboard and mouse can go over HID/OTG (including a control-only Pure HID mode), and on Linux the phone's mic can show up as a virtual input for OBS or Discord, with optional RNNoise filtering. Other things in the box: audio routing for the mirrored session, drag and drop for APKs and files, a tray icon, notifications, one-click adb/scrcpy setup with checksum checks, and signed AppImage updates. The interface is translated into eight languages.
 
-**2.6.2** is the current release. Linux is the most complete build (tray, virtual microphone, signed in-app updates); macOS and Windows carry the full capture and control UI, and their update dialog links straight to the matching package. MITNC-1.0.
+**2.6.2** is the current release. Linux gets the most attention (tray, virtual microphone, signed in-app updates). macOS and Windows have the full capture and control UI, and the update dialog links straight to the right package. MITNC-1.0.
 
 <sub>[releases](https://github.com/yanhenrique-dev/OpenScrcpy/releases/latest) · [source](https://github.com/yanhenrique-dev/OpenScrcpy) · [donate](https://pt.liberapay.com/mryofc/)</sub>
 
@@ -67,9 +67,9 @@ Device-aware options probe the connected phone's Android SDK, encoders and camer
 
 #### [WhatsPlus](https://github.com/yanhenrique-dev/whatsplus-releases)
 
-A native WhatsApp client for Linux, macOS and Windows, written in Rust with egui, fastframe and whatsapp-rust. It's a personal fork of ZapFast Plus — itself a fork of [ZapFast](https://github.com/crmne/zapfast) by Carmine Paolino — that adds privacy, productivity, media, status and interface options: ghost mode, freeze last seen, anti-delete, view-once preservation, scheduled messages, auto-replies, a download manager, per-chat wallpapers and more, with the archive encrypted by SQLCipher and its key kept in the OS keyring.
+A native WhatsApp client for Linux, macOS and Windows, written in Rust with egui, fastframe and whatsapp-rust. It's a personal fork of ZapFast Plus, which is itself a fork of [ZapFast](https://github.com/crmne/zapfast) by Carmine Paolino. The fork adds ghost mode, last seen freeze, anti-delete, preserved view-once media, scheduled messages, auto-replies, a download manager, per-chat wallpapers, and a long list of other privacy and interface options. Chats are stored with SQLCipher and the key lives in the OS keyring.
 
-The source is private; installers, archives, checksums and update signatures are published in [whatsplus-releases](https://github.com/yanhenrique-dev/whatsplus-releases). **0.33.0** is the current build. Not affiliated with WhatsApp, Meta, ZapFast or ZapFast Plus — use at your own risk.
+The source stays private. Builds, checksums and update signatures are published in [whatsplus-releases](https://github.com/yanhenrique-dev/whatsplus-releases), with **0.33.0** as the current build. I'm not affiliated with WhatsApp, Meta, ZapFast or ZapFast Plus, so use it at your own risk.
 
 <sub>[download](https://github.com/yanhenrique-dev/whatsplus-releases/releases/latest) · [release repo](https://github.com/yanhenrique-dev/whatsplus-releases) · [whatsapp-rust](https://github.com/oxidezap/whatsapp-rust)</sub>
 
@@ -84,11 +84,11 @@ The source is private; installers, archives, checksums and update signatures are
 
 #### [KernelCode](https://github.com/yanhenrique-dev/KernelCode)
 
-A desktop GUI for OpenCode sessions on Linux. It runs the OpenCode CLI you already installed and signed in to, and turns sessions into tabs: the composer is the input, the transcript is the workspace, and split panes let you compare work side by side. It doesn't sell tokens.
+A desktop GUI for OpenCode sessions on Linux. It runs the OpenCode CLI you already installed and logged in to, and puts sessions in tabs: you type in the composer, the transcript is the workspace, and split panes let you keep two sessions side by side. It doesn't sell tokens.
 
-Projects keep sessions organized with a file browser and diff review, git worktrees give parallel tasks their own checkout, and an editor and terminal live in the same workspace. A usage chip in the footer shows the 5-hour, weekly and monthly allowances with reset countdowns; `/operator` lets an agent open sessions and manage worktrees; and on Wayland there's optional KWin background blur. English and Brazilian Portuguese interface following the system language, Tauri 2 + Rust + React, packaged as `.deb`, `.rpm` and AppImage.
+Projects keep sessions organized, with a file browser and diff review built in. Git worktrees give parallel tasks their own checkout, and there's an editor and terminal in the same window. The footer shows your 5-hour, weekly and monthly usage with reset countdowns. Start a message with `/operator` and the agent can open sessions and manage worktrees itself. On Wayland there's optional KWin blur for a glassy window. The interface ships in English and Brazilian Portuguese, following the system language. Built with Tauri 2, Rust and React, packaged as `.deb`, `.rpm` and AppImage.
 
-**0.21.1** is current. Early maturity — Monos and remote sessions are experimental. Requires OpenCode v2 (2.4.2 tested) and Wayland; MITNC-1.0.
+**0.21.1** is out. It's still early: Monos and remote sessions are experimental. You need OpenCode v2 (2.4.2 is the tested release) and Wayland. MITNC-1.0.
 
 <sub>[download](https://github.com/yanhenrique-dev/KernelCode/releases/latest) · [source](https://github.com/yanhenrique-dev/KernelCode) · [appearance docs](https://github.com/yanhenrique-dev/KernelCode/blob/main/docs/appearance.md)</sub>
 
@@ -103,9 +103,9 @@ Projects keep sessions organized with a file browser and diff review, git worktr
 
 #### [Cadê Plasma Loading](https://github.com/yanhenrique-dev/kde-plasma-loading)
 
-An animated splash screen for KDE Plasma 6: the Cadê Plasma logo drawn as 100 transparent PNG frames (400×400) looping every 2.5 s at 40 fps, in a QML splash page over black. Install it from System Settings → Colors & Themes → Splash Screen → Get New…, run `./install.sh`, or install the release tarball with `kpackagetool6 -t Plasma/LookAndFeel -i`.
+A splash screen for KDE Plasma 6 made from the Cadê Plasma logo. The animation is 100 transparent PNG frames (400×400) on a loop of 2.5 s at 40 fps, played by a QML splash page over black. To install it, open System Settings → Colors & Themes → Splash Screen → Get New…, run `./install.sh`, or install the release tarball with `kpackagetool6 -t Plasma/LookAndFeel -i`.
 
-The frames come from a browser renderer in `source/` (`render-loop.html` + `render-frames.cjs`), so the whole animation can be rebuilt. Requires Plasma 6; MIT.
+All the frames come from the small browser renderer in `source/` (`render-loop.html` plus `render-frames.cjs`), so you can change the timing and rebuild the whole animation. Needs Plasma 6. MIT.
 
 <sub>[release](https://github.com/yanhenrique-dev/kde-plasma-loading/releases/latest) · [source](https://github.com/yanhenrique-dev/kde-plasma-loading) · [preview](https://github.com/yanhenrique-dev/kde-plasma-loading/blob/main/screenshots/preview.webp)</sub>
 
@@ -120,9 +120,9 @@ The frames come from a browser renderer in `source/` (`render-loop.html` + `rend
 
 #### [development-harness](https://github.com/yanhenrique-dev/development-harness)
 
-A personal mirror of [andrescevp/development-harness](https://github.com/andrescevp/development-harness): an [OpenCode](https://opencode.ai) V2 plugin that bundles an opinionated, plan-driven development harness with 8 agents and 17 skills. `main` tracks upstream plus the research-agent proposal merged from `develop` ([upstream issue #3](https://github.com/andrescevp/development-harness/issues/3) · [PR #4](https://github.com/andrescevp/development-harness/pull/4)).
+My personal mirror of [andrescevp/development-harness](https://github.com/andrescevp/development-harness), an [OpenCode](https://opencode.ai) V2 plugin that bundles a plan-driven development harness with 8 agents and 17 skills. `main` follows upstream and also carries the research-agent proposal I merged from `develop` ([upstream issue #3](https://github.com/andrescevp/development-harness/issues/3), [PR #4](https://github.com/andrescevp/development-harness/pull/4)).
 
-The loop is five steps — plan, execute in phases, review, verify and document — with dual-status tracking and halt-on-blocker safeguards. It adds `dh_plan_*` tools for plans in `docs/plans`, DuckDB sheet tools, logged command execution and a full QA gate: Biome, Knip, jscpd, dependency-cruiser, OSV-Scanner, Semgrep, Vitest and TypeScript.
+The loop has five steps: plan, execute in phases, review, verify and document. Plans track phases and sub-tasks with separate statuses, and the agent halts if it hits a blocker. It adds `dh_plan_*` tools for plans in `docs/plans`, DuckDB sheet tools, logged command runs, and a QA gate with Biome, Knip, jscpd, dependency-cruiser, OSV-Scanner, Semgrep, Vitest and TypeScript.
 
 <sub>[source](https://github.com/yanhenrique-dev/development-harness) · [upstream](https://github.com/andrescevp/development-harness) · [research-agent PR](https://github.com/yanhenrique-dev/development-harness/pull/1)</sub>
 
@@ -147,9 +147,9 @@ The loop is five steps — plan, execute in phases, review, verify and document 
 <p align="center">
   <img src="assets/downloads.gif" alt="Total release asset downloads across all public repositories" />
   <br/>
-  <sub>Release file downloads across all my public repositories · refreshed every 6 hours</sub>
+  <sub>Release file downloads across all my public repos, refreshed every 6 hours</sub>
   <br/>
-  <sub>Counts each file download, including pre-releases; excludes source ZIPs and clones. <a href="assets/downloads.json">Breakdown by repository</a> · artwork via <a href="https://github.com/journey-ad/Moe-Counter">Moe Counter</a></sub>
+  <sub>Every file download counts, pre-releases included. Source ZIPs and clones don't. <a href="assets/downloads.json">Breakdown by repository</a> · artwork via <a href="https://github.com/journey-ad/Moe-Counter">Moe Counter</a></sub>
 </p>
 
 ### Stats
@@ -165,4 +165,4 @@ The loop is five steps — plan, execute in phases, review, verify and document 
   </picture>
 </p>
 
-<p align="center"><sub>building things in Brazil — @yanhenrique-dev</sub></p>
+<p align="center"><sub>building things in Brazil · @yanhenrique-dev</sub></p>
