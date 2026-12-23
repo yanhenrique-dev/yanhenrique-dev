@@ -27,7 +27,7 @@ def pages(path):
 
 
 def render_counter(total):
-    from PIL import Image, ImageSequence
+    from PIL import Image, ImageOps, ImageSequence
     sprites = []
     for digit in str(total).zfill(7):
         with Image.open(ROOT / 'assets/moe-counter' / f'{digit}.gif') as image:
@@ -49,6 +49,8 @@ def render_counter(total):
                 elapsed -= duration
             canvas.alpha_composite(frame, (x, height - frame.height))
             x += frame.width
+        gray = ImageOps.autocontrast(ImageOps.grayscale(canvas.convert('RGB')))
+        canvas = Image.merge('RGBA', (gray, gray, gray, canvas.getchannel('A')))
         palette = canvas.convert('RGB').quantize(colors=255)
         palette.paste(255, mask=canvas.getchannel('A').point(lambda alpha: 255 if alpha == 0 else 0))
         palette.info['transparency'] = 255

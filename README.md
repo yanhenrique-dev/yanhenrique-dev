@@ -11,7 +11,7 @@
   <a href="https://github.com/yanhenrique-dev">@yanhenrique-dev</a>
 </p>
 
-<p align="center"><img src="assets/divider.svg" alt="" width="900" /></p>
+---
 
 ```
 yan; Yan Henridev; Yan Henrique; yanhenrique-dev; mryofc; wtv
@@ -25,20 +25,14 @@ Just a young person who loves building things:
 - Mostly Rust and TypeScript these days. I pick C++ / Qt when a desktop app needs to feel native, and I still write HTML, CSS and the occasional bit of Luau
 - Three things take most of my time: **OpenScrcpy** (Android on the desktop), **WhatsPlus** (a native WhatsApp client) and **KernelCode** (an OpenCode GUI for Linux)
 
-### Toolbox
-
-<p>
-  <img src="https://skillicons.dev/icons?i=rust,ts,js,cpp,qt,lua,tauri,react,html,css,linux,git" alt="tech stack" />
-</p>
-
-<p align="center"><img src="assets/divider.svg" alt="" width="900" /></p>
+---
 
 ### Projects
 
 <a href="https://github.com/yanhenrique-dev/OpenScrcpy">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/openscrcpy-dark.svg" />
-    <img src="assets/openscrcpy-light.svg" alt="OpenScrcpy: mirror, control and use your Android device from the desktop" width="860" />
+    <img src="assets/openscrcpy-light.svg" alt="OpenScrcpy: Android on your desktop" width="860" />
   </picture>
 </a>
 
@@ -57,7 +51,7 @@ Before you connect, it checks the phone's Android version, encoders and cameras,
 <a href="https://github.com/yanhenrique-dev/whatsplus-releases">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/whatsplus-dark.svg" />
-    <img src="assets/whatsplus-light.svg" alt="WhatsPlus: a native WhatsApp client for Linux, macOS and Windows" width="860" />
+    <img src="assets/whatsplus-light.svg" alt="WhatsPlus: WhatsApp, written in Rust" width="860" />
   </picture>
 </a>
 
@@ -74,7 +68,7 @@ The source stays private. Builds, checksums and update signatures are published 
 <a href="https://github.com/yanhenrique-dev/KernelCode">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/kernelcode-dark.svg" />
-    <img src="assets/kernelcode-light.svg" alt="KernelCode: a desktop GUI for OpenCode sessions on Linux" width="860" />
+    <img src="assets/kernelcode-light.svg" alt="KernelCode: a desktop app for OpenCode" width="860" />
   </picture>
 </a>
 
@@ -93,7 +87,7 @@ Projects keep sessions organized, with a file browser and diff review built in. 
 <a href="https://github.com/yanhenrique-dev/kde-plasma-loading">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/kde-plasma-loading-dark.svg" />
-    <img src="assets/kde-plasma-loading-light.svg" alt="Cadê Plasma Loading: an animated splash screen for KDE Plasma 6" width="860" />
+    <img src="assets/kde-plasma-loading-light.svg" alt="Cadê Plasma Loading: a moving splash for Plasma 6" width="860" />
   </picture>
 </a>
 
@@ -110,7 +104,7 @@ All the frames come from the small browser renderer in `source/` (`render-loop.h
 <a href="https://github.com/yanhenrique-dev/development-harness">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/development-harness-dark.svg" />
-    <img src="assets/development-harness-light.svg" alt="development-harness: a plan-driven development harness plugin for OpenCode" width="860" />
+    <img src="assets/development-harness-light.svg" alt="development-harness: 8 agents working from a plan" width="860" />
   </picture>
 </a>
 
@@ -126,13 +120,13 @@ The loop has five steps: plan, execute in phases, review, verify and document. P
 
 > More at **[github.com/yanhenrique-dev](https://github.com/yanhenrique-dev)**
 
-<p align="center"><img src="assets/divider.svg" alt="" width="900" /></p>
+---
 
 ### Elsewhere
 
 <p>
-  <a href="https://x.com/Yanhenriqueofc"><img src="https://img.shields.io/badge/X-@Yanhenriqueofc-0c1f14?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:yanhenriquedev@gmail.com"><img src="https://img.shields.io/badge/email-yanhenriquedev@gmail.com-007a2f?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
+  <a href="https://x.com/Yanhenriqueofc"><img src="https://img.shields.io/badge/X-@Yanhenriqueofc-262626?style=flat-square&labelColor=0a0a0a&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:yanhenriquedev@gmail.com"><img src="https://img.shields.io/badge/email-yanhenriquedev@gmail.com-262626?style=flat-square&labelColor=0a0a0a&logo=gmail&logoColor=white" alt="email" /></a>
 </p>
 
 ### Downloads
@@ -149,12 +143,12 @@ The loop has five steps: plan, execute in phases, review, verify and document. P
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=yanhenrique-dev&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=1fc35c&icon_color=ffdf00&text_color=eef7ef&ring_color=1fc35c" />
-    <img src="https://github-stats-extended.vercel.app/api?username=yanhenrique-dev&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=007a2f&icon_color=007a2f&text_color=0c1f14&ring_color=009739" alt="github stats" height="150" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=yanhenrique-dev&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=ffffff&icon_color=ffffff&text_color=ffffff&ring_color=ffffff" />
+    <img src="https://github-stats-extended.vercel.app/api?username=yanhenrique-dev&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=0a0a0a&icon_color=0a0a0a&text_color=0a0a0a&ring_color=0a0a0a" alt="github stats" height="150" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=yanhenrique-dev&layout=compact&hide_border=true&hide_title=true&langs_count=8&bg_color=00000000&title_color=1fc35c&text_color=eef7ef" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=yanhenrique-dev&layout=compact&hide_border=true&hide_title=true&langs_count=8&bg_color=00000000&title_color=007a2f&text_color=0c1f14" alt="top languages" height="150" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=yanhenrique-dev&layout=compact&hide_border=true&hide_title=true&langs_count=8&bg_color=00000000&title_color=ffffff&text_color=ffffff" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=yanhenrique-dev&layout=compact&hide_border=true&hide_title=true&langs_count=8&bg_color=00000000&title_color=0a0a0a&text_color=0a0a0a" alt="top languages" height="150" />
   </picture>
 </p>
 
