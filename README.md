@@ -1,15 +1,11 @@
 <p align="center">
-  <a href="https://mryofc.vercel.app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-      <img src="assets/header-light.svg" alt="Yan Henridev, a young person who loves building things" width="900" />
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+    <img src="assets/header-light.svg" alt="Yan Henridev, a young person who loves building things" width="900" />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://mryofc.vercel.app">mryofc.vercel.app</a>
-  &nbsp;·&nbsp;
   <a href="https://x.com/Yanhenriqueofc">@Yanhenriqueofc</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/yanhenrique-dev">@yanhenrique-dev</a>
@@ -128,17 +124,14 @@ The loop has five steps: plan, execute in phases, review, verify and document. P
 
 <br/>
 
-> More at **[mryofc.vercel.app](https://mryofc.vercel.app)** and **[github.com/yanhenrique-dev](https://github.com/yanhenrique-dev)**
+> More at **[github.com/yanhenrique-dev](https://github.com/yanhenrique-dev)**
 
 <p align="center"><img src="assets/divider.svg" alt="" width="900" /></p>
 
 ### Elsewhere
 
 <p>
-  <a href="https://mryofc.vercel.app"><img src="https://img.shields.io/badge/website-mryofc.vercel.app-007a2f?style=for-the-badge&logo=safari&logoColor=white" alt="website" /></a>
   <a href="https://x.com/Yanhenriqueofc"><img src="https://img.shields.io/badge/X-@Yanhenriqueofc-0c1f14?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://www.instagram.com/mryhofc/"><img src="https://img.shields.io/badge/instagram-@mryhofc-002776?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" /></a>
-  <a href="https://www.tiktok.com/@ithe.y"><img src="https://img.shields.io/badge/tiktok-@ithe.y-0c1f14?style=for-the-badge&logo=tiktok&logoColor=FFDF00" alt="tiktok" /></a>
   <a href="mailto:yanhenriquedev@gmail.com"><img src="https://img.shields.io/badge/email-yanhenriquedev@gmail.com-007a2f?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
 </p>
 
