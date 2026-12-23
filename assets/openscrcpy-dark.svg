@@ -1,106 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="180" viewBox="0 0 860 180" role="img" aria-label="OpenScrcpy: mirror, control and use your Android device from the desktop">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200" role="img" aria-label="OpenScrcpy: mirror your Android screen, use the phone as a webcam or share its microphone">
 <title>OpenScrcpy</title>
 <style>
-.ti{font:700 34px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#eef7ef}
-.sub{font:400 15px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#93a89a}
-.eb{font:600 12px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#4cd97c;letter-spacing:3px}
-.chip{font:600 9px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#eef7ef}
-.chipb{fill:#4cd97c;fill-opacity:.10;stroke:#4cd97c;stroke-opacity:.34}
-.au{transform-box:fill-box;transform-origin:center;animation:au 12s ease-in-out infinite alternate}
-@keyframes au{0%{opacity:.5;transform:translateX(-20px) scale(.92)}100%{opacity:1;transform:translateX(26px) scale(1.08)}}
-.tg-on{animation:tga 7s ease-in-out infinite}.tg-off{opacity:0;animation:tgb 7s ease-in-out infinite}
-@keyframes tga{0%,40%{opacity:1}50%,88%{opacity:0}97%,100%{opacity:1}}
-@keyframes tgb{0%,40%{opacity:0}50%,88%{opacity:1}97%,100%{opacity:0}}
-.pulse{animation:pulse 2.4s ease-in-out infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-.float2{transform-box:fill-box;transform-origin:center;animation:float2 9s ease-in-out infinite alternate}
-@keyframes float2{0%{transform:translateY(2px)}100%{transform:translateY(-2px)}}
-.scan{animation:scan 4.5s linear infinite}
-@keyframes scan{0%{transform:translateY(0)}70%,100%{transform:translateY(88px)}}
-.glowbtn{animation:glowbtn 7s ease-in-out infinite}
-@keyframes glowbtn{0%,100%{opacity:1}50%{opacity:.82}}
-.sld{animation:sld 6s ease-in-out infinite}
-@keyframes sld{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+.ti{font:800 34px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;letter-spacing:-.7px;fill:#f0f6f1}
+.ds{font:400 15.5px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#b2c3b7}
+.mt{font:500 12.5px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#7f9487;letter-spacing:.1px}
+@keyframes blink{0%,42%,48%,100%{transform:scaleY(1)}45%{transform:scaleY(.1)}}
+.eyes{transform-box:fill-box;transform-origin:center;animation:blink 5.5s ease-in-out infinite}
+.brk{animation:brk 4s ease-in-out infinite alternate}
+@keyframes brk{0%{opacity:.45}100%{opacity:1}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1410"/><stop offset="1" stop-color="#0c1320"/></linearGradient>
-<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity=".06"/></pattern>
-<radialGradient id="glowA"><stop offset="0" stop-color="#2cb44a" stop-opacity=".26"/><stop offset="1" stop-color="#2cb44a" stop-opacity="0"/></radialGradient>
-<radialGradient id="glowB"><stop offset="0" stop-color="#3b5cf6" stop-opacity=".30"/><stop offset="1" stop-color="#3b5cf6" stop-opacity="0"/></radialGradient>
-<clipPath id="card"><rect width="860" height="180" rx="18"/></clipPath>
-<linearGradient id="obtn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b5cf6"/><stop offset="1" stop-color="#5b78ff"/></linearGradient>
-<linearGradient id="ophone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#36d16a"/><stop offset="1" stop-color="#0b7a37"/></linearGradient>
-<clipPath id="owin"><rect x="506" y="28" width="272" height="124" rx="10"/></clipPath>
-<clipPath id="oscreen"><rect x="756" y="50" width="48" height="90" rx="5"/></clipPath>
-</defs>
-<g clip-path="url(#card)">
-<rect width="860" height="180" rx="18" fill="url(#bg)"/>
-<rect width="860" height="180" fill="url(#dots)"/>
-<ellipse class="au" cx="130" cy="60" rx="260" ry="130" fill="url(#glowA)"/>
-<ellipse class="au" cx="760" cy="160" rx="240" ry="120" fill="url(#glowB)" style="animation-delay:-6s"/>
-<g transform="translate(14 0)"><g class="float2">
-<rect x="506" y="28" width="272" height="124" rx="10" fill="#171a1c" stroke="rgba(255,255,255,.14)"/>
-<g clip-path="url(#owin)">
-  <rect x="506" y="28" width="272" height="18" fill="#26292c"/>
-  <circle cx="520" cy="37" r="2.4" fill="#f88686"/><circle cx="529" cy="37" r="2.4" fill="#e0c559"/><circle cx="538" cy="37" r="2.4" fill="#57d06f"/>
-  <text x="548" y="40" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="7.5" font-weight="600" fill="#a9afb5">OpenScrcpy</text>
-  <text x="770" y="40" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Cascadia Mono',Consolas,ui-monospace,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="6" fill="#6f767c">v2.6.2</text>
-  <rect x="506" y="46" width="88" height="106" fill="#232629"/>
-  <text x="516" y="62" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6.6" font-weight="600" fill="#9aa1a8">Device Hub</text>
-  <rect x="512" y="69" width="76" height="42" rx="5" fill="#2b2e32" stroke="#3b5cf6" stroke-opacity=".85"/>
-  <circle cx="521" cy="79" r="2.6" fill="#2cb44a"/>
-  <text x="527" y="81.5" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="7" font-weight="600" fill="#eef0f2">Pixel 8</text>
-  <circle class="pulse" cx="580" cy="79" r="1.8" fill="#57d06f"/>
-  <rect x="517" y="86" width="24" height="9" rx="2.5" fill="#3b5cf6"/><text x="529" y="92.6" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.2" font-weight="700" fill="#ffffff">USB</text>
-  <rect x="544" y="86" width="28" height="9" rx="2.5" fill="none" stroke="#5a6067"/><text x="558" y="92.6" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.2" font-weight="600" fill="#9aa1a8">Wi-Fi</text>
-  <text x="517" y="105" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.2" fill="#858c93">Android 14 · 87%</text>
-  <text x="516" y="122" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6.4" font-weight="600" fill="#9aa1a8">Flash / Push files</text>
-  <rect x="512" y="127" width="76" height="19" rx="4" fill="#26292c" stroke="#42474d" stroke-dasharray="2.5 2.5"/>
-  <text x="550" y="139" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.4" fill="#858c93">Drop APK or any file</text>
-  <rect x="596" y="53" width="40" height="16" rx="8" fill="#3b5cf6"/>
-  <text x="616" y="63.5" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.8" font-weight="600" fill="#ffffff">Screen</text>
-  <text x="652" y="63.5" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.8" font-weight="500" fill="#9aa1a8">Camera</text>
-  <text x="686" y="63.5" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.8" font-weight="500" fill="#9aa1a8">Desktop</text>
-  <text x="727" y="63.5" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.8" font-weight="500" fill="#9aa1a8">Microphone</text>
-  <line x1="596" y1="76" x2="744" y2="76" stroke="#30343a"/>
-  <text x="597" y="91" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6.2" fill="#c8cdd2">HID keyboard</text>
-  <g class="tg-on"><rect x="666" y="83" width="20" height="11" rx="5.5" fill="#3b5cf6"/><circle cx="681" cy="88.5" r="3.8" fill="#ffffff"/></g>
-  <g class="tg-off"><rect x="666" y="83" width="20" height="11" rx="5.5" fill="#3a3f45"/><circle cx="676" cy="88.5" r="3.8" fill="#aab0b6"/></g>
-  <text x="597" y="109" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6.2" fill="#c8cdd2">HID mouse</text>
-  <rect x="666" y="101" width="20" height="11" rx="5.5" fill="#3a3f45"/><circle cx="676" cy="106.5" r="3.8" fill="#aab0b6"/>
-  <text x="597" y="125" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6.2" fill="#c8cdd2">Pure HID</text>
-  <rect x="666" y="117" width="20" height="11" rx="5.5" fill="#3a3f45"/><circle cx="676" cy="122.5" r="3.8" fill="#aab0b6"/>
-  <rect class="glowbtn" x="598" y="133" width="104" height="14" rx="4.5" fill="url(#obtn)"/>
-  <text x="650" y="142.6" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6.2" font-weight="700" fill="#ffffff">Start mirroring</text>
-  <g font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">
-    <text x="696" y="89" font-size="5.2" font-weight="600" fill="#9aa1a8">Bitrate</text>
-    <text x="744" y="89" text-anchor="end" font-size="5.2" font-weight="700" fill="#8fa6ff">8M</text>
-    <rect x="696" y="95" width="48" height="2.6" rx="1.3" fill="#3a3f45"/>
-    <g class="sld"><rect x="696" y="95" width="19" height="2.6" rx="1.3" fill="#3b5cf6"/><circle cx="715" cy="96.3" r="3.4" fill="#ffffff"/></g>
-    <text x="696" y="112" font-size="4.9" fill="#6f767c" letter-spacing=".5">H.264 · AUTO · 60</text>
-  </g>
+<defs></defs>
+<rect x=".5" y=".5" width="859" height="199" rx="16" fill="#0c1511" stroke="rgba(255,255,255,.14)"/>
+<g>
+<rect x="470" y="30" width="238" height="124" rx="14" fill="#101614" stroke="rgba(255,255,255,.24)" stroke-opacity="1" stroke-width="1.5"/>
+<rect x="484" y="44" width="210" height="96" rx="8" fill="#0d2419"/>
+<path d="M573 82l-8-12M605 82l8-12" stroke="#3ddc84" stroke-width="3.8" stroke-linecap="round"/>
+<path d="M563 101a26 26 0 0 1 52 0z" fill="#3ddc84"/>
+<g class="eyes" fill="#0d2419"><circle cx="579" cy="89" r="3.5"/><circle cx="599" cy="89" r="3.5"/></g>
+<g class="brk" fill="none" stroke="#6b86ff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M496 68V56h12"/><path d="M682 68V56h-12"/><path d="M496 116v12h12"/><path d="M682 116v12h-12"/>
 </g>
-<ellipse cx="780" cy="157" rx="34" ry="4" fill="#000000" opacity=".35"/>
-<rect x="752" y="40" width="56" height="112" rx="10" fill="#0b0c0e" stroke="#4b5057" stroke-width="1"/>
-<rect x="756" y="50" width="48" height="90" rx="5" fill="url(#ophone)"/>
-<rect x="773" y="45" width="14" height="3" rx="1.5" fill="#0b0c0e"/>
-<g fill="#ffffff">
-  <path d="M767 94a13 13 0 0 1 26 0z"/>
-  <circle cx="775" cy="89" r="1.7" fill="#0f8a3f"/><circle cx="785" cy="89" r="1.7" fill="#0f8a3f"/>
-  <rect x="769" y="79" width="2.2" height="8" rx="1.1" transform="rotate(-32 770 83)"/>
-  <rect x="789" y="79" width="2.2" height="8" rx="1.1" transform="rotate(32 790 83)"/>
+<path d="M578 154h22l10 16h-42z" fill="#101614" stroke="rgba(255,255,255,.24)" stroke-opacity="1" stroke-width="1.5"/>
+<rect x="552" y="170" width="72" height="6" rx="3" fill="#101614" stroke="rgba(255,255,255,.24)" stroke-opacity="1" stroke-width="1.5"/>
+<rect x="728" y="44" width="68" height="118" rx="15" fill="#101614" stroke="rgba(255,255,255,.24)" stroke-opacity="1" stroke-width="1.5"/>
+<rect x="762" y="50" width="16" height="3.2" rx="1.6" fill="rgba(255,255,255,.28)"/>
+<rect x="735" y="58" width="54" height="92" rx="7" fill="#0d2419"/>
+<path d="M754 95l-4-6M770 95l4-6" stroke="#3ddc84" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M749 105a13 13 0 0 1 26 0z" fill="#3ddc84"/>
+<g class="eyes" fill="#0d2419"><circle cx="757" cy="99" r="2"/><circle cx="767" cy="99" r="2"/></g>
 </g>
-<g clip-path="url(#oscreen)"><rect class="scan" x="756" y="50" width="48" height="16" fill="#ffffff" opacity=".22"/></g>
-<rect x="740" y="30" width="42" height="15" rx="7.5" fill="#2cb44a"/>
-<circle class="pulse" cx="749" cy="37.5" r="2.1" fill="#ffffff"/>
-<text x="755" y="40.1" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6" font-weight="700" fill="#ffffff">USB</text>
-</g></g>
-</g>
-<rect x=".5" y=".5" width="859" height="179" rx="17.5" fill="none" stroke="rgba(76,217,124,.24)"/>
-<image href="data:image/png;base64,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" x="38" y="49" width="56" height="56" preserveAspectRatio="xMidYMid meet"/>
-<text class="eb" x="107" y="46">ANDROID · DESKTOP · RUST + GPUI</text>
-<text class="ti" x="106" y="89">OpenScrcpy</text>
-<text class="sub" x="107" y="115">mirror · webcam · virtual display · microphone</text>
-<rect class="chipb" x="106" y="130" width="38" height="20" rx="10"/><text class="chip" x="125.0" y="143.3" text-anchor="middle">Rust</text><rect class="chipb" x="150" y="130" width="38" height="20" rx="10"/><text class="chip" x="169.0" y="143.3" text-anchor="middle">GPUI</text><rect class="chipb" x="194" y="130" width="134" height="20" rx="10"/><text class="chip" x="261.0" y="143.3" text-anchor="middle">Linux · macOS · Windows</text>
+<image href="data:image/png;base64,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" x="44" y="36" width="38" height="38" preserveAspectRatio="xMidYMid meet"/>
+<text class="ti" x="43" y="106">OpenScrcpy</text>
+<text class="ds" x="44" y="131"><tspan x="44" dy="0">Mirror your Android screen, use the phone as a</tspan><tspan x="44" dy="18.5">webcam, or share its microphone with your PC.</tspan></text>
+<text class="mt" x="44" y="170">v2.6.2, Rust + GPUI, for Linux, macOS and Windows</text>
 </svg>

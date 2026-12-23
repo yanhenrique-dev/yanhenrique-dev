@@ -27,7 +27,7 @@ Just a young person who loves building things:
 
 - Developer from Brazil, building my stuff under **Ycorp**
 - Mostly Rust and TypeScript these days. I pick C++ / Qt when a desktop app needs to feel native, and I still write HTML, CSS and the occasional bit of Luau
-- Right now that's **OpenScrcpy** (Android on the desktop), **WhatsPlus** (a native WhatsApp client) and **KernelCode** (a proper GUI for OpenCode sessions on Linux)
+- Three things take most of my time: **OpenScrcpy** (Android on the desktop), **WhatsPlus** (a native WhatsApp client) and **KernelCode** (an OpenCode GUI for Linux)
 
 ### Toolbox
 
@@ -50,7 +50,7 @@ Just a young person who loves building things:
 
 Android on your desktop. Mirror the screen, use the phone as a webcam, open a virtual display, or send its microphone to your PC. It's built on scrcpy and adb in Rust with GPUI, so there's no webview, Node.js or TypeScript inside. It works on Linux x86_64, macOS 11+ (universal) and Windows 10/11 x64.
 
-Before you connect, it checks the phone's Android version, encoders and cameras, so modes the device can't do are disabled with a reason instead of breaking halfway through. Wireless pairing keeps a history, keyboard and mouse can go over HID/OTG (including a control-only Pure HID mode), and on Linux the phone's mic can show up as a virtual input for OBS or Discord, with optional RNNoise filtering. Other things in the box: audio routing for the mirrored session, drag and drop for APKs and files, a tray icon, notifications, one-click adb/scrcpy setup with checksum checks, and signed AppImage updates. The interface is translated into eight languages.
+Before you connect, it checks the phone's Android version, encoders and cameras, so modes the device can't do are disabled with a reason instead of breaking halfway through. Wireless pairing keeps a history, keyboard and mouse can go over HID/OTG (including a control-only Pure HID mode), and on Linux the phone's mic can show up as a virtual input for OBS or Discord, with optional RNNoise filtering. There's also audio routing for the mirrored session, drag and drop for APKs and files, a tray icon, notifications, one-click adb/scrcpy setup with checksum checks, and signed AppImage updates. The interface is translated into eight languages.
 
 **2.6.2** is the current release. Linux gets the most attention (tray, virtual microphone, signed in-app updates). macOS and Windows have the full capture and control UI, and the update dialog links straight to the right package. MITNC-1.0.
 
@@ -67,7 +67,7 @@ Before you connect, it checks the phone's Android version, encoders and cameras,
 
 #### [WhatsPlus](https://github.com/yanhenrique-dev/whatsplus-releases)
 
-A native WhatsApp client for Linux, macOS and Windows, written in Rust with egui, fastframe and whatsapp-rust. It's a personal fork of ZapFast Plus, which is itself a fork of [ZapFast](https://github.com/crmne/zapfast) by Carmine Paolino. The fork adds ghost mode, last seen freeze, anti-delete, preserved view-once media, scheduled messages, auto-replies, a download manager, per-chat wallpapers, and a long list of other privacy and interface options. Chats are stored with SQLCipher and the key lives in the OS keyring.
+A native WhatsApp client for Linux, macOS and Windows, written in Rust with egui, fastframe and whatsapp-rust. It's a personal fork of ZapFast Plus, which is itself a fork of [ZapFast](https://github.com/crmne/zapfast) by Carmine Paolino. The fork adds options like ghost mode, last seen freeze, anti-delete, preserved view-once media, scheduled messages, auto-replies, a download manager and per-chat wallpapers. Chats are stored with SQLCipher and the key lives in the OS keyring.
 
 The source stays private. Builds, checksums and update signatures are published in [whatsplus-releases](https://github.com/yanhenrique-dev/whatsplus-releases), with **0.33.0** as the current build. I'm not affiliated with WhatsApp, Meta, ZapFast or ZapFast Plus, so use it at your own risk.
 
@@ -84,9 +84,9 @@ The source stays private. Builds, checksums and update signatures are published 
 
 #### [KernelCode](https://github.com/yanhenrique-dev/KernelCode)
 
-A desktop GUI for OpenCode sessions on Linux. It runs the OpenCode CLI you already installed and logged in to, and puts sessions in tabs: you type in the composer, the transcript is the workspace, and split panes let you keep two sessions side by side. It doesn't sell tokens.
+A desktop GUI for OpenCode sessions on Linux. It runs the OpenCode CLI you already installed and logged in to, and puts sessions in tabs: you type in the composer, the transcript is the workspace, and split panes let you keep two sessions side by side.
 
-Projects keep sessions organized, with a file browser and diff review built in. Git worktrees give parallel tasks their own checkout, and there's an editor and terminal in the same window. The footer shows your 5-hour, weekly and monthly usage with reset countdowns. Start a message with `/operator` and the agent can open sessions and manage worktrees itself. On Wayland there's optional KWin blur for a glassy window. The interface ships in English and Brazilian Portuguese, following the system language. Built with Tauri 2, Rust and React, packaged as `.deb`, `.rpm` and AppImage.
+Projects keep sessions organized, with a file browser and diff review built in. Git worktrees give parallel tasks their own checkout, and there's an editor and terminal in the same window. The footer shows your 5-hour, weekly and monthly usage with reset countdowns. Start a message with `/operator` and the agent can open sessions and manage worktrees itself. On Wayland there's optional KWin blur for a glassy window. The interface ships in English and Brazilian Portuguese, following the system language. It's built with Tauri 2, Rust and React and packaged as `.deb`, `.rpm` and AppImage.
 
 **0.21.1** is out. It's still early: Monos and remote sessions are experimental. You need OpenCode v2 (2.4.2 is the tested release) and Wayland. MITNC-1.0.
 
@@ -120,7 +120,7 @@ All the frames come from the small browser renderer in `source/` (`render-loop.h
 
 #### [development-harness](https://github.com/yanhenrique-dev/development-harness)
 
-My personal mirror of [andrescevp/development-harness](https://github.com/andrescevp/development-harness), an [OpenCode](https://opencode.ai) V2 plugin that bundles a plan-driven development harness with 8 agents and 17 skills. `main` follows upstream and also carries the research-agent proposal I merged from `develop` ([upstream issue #3](https://github.com/andrescevp/development-harness/issues/3), [PR #4](https://github.com/andrescevp/development-harness/pull/4)).
+My personal mirror of [andrescevp/development-harness](https://github.com/andrescevp/development-harness), an [OpenCode](https://opencode.ai) V2 plugin that ships 8 agents and 17 skills for plan-driven development. `main` follows upstream and also carries the research-agent proposal I merged from `develop` ([upstream issue #3](https://github.com/andrescevp/development-harness/issues/3), [PR #4](https://github.com/andrescevp/development-harness/pull/4)).
 
 The loop has five steps: plan, execute in phases, review, verify and document. Plans track phases and sub-tasks with separate statuses, and the agent halts if it hits a blocker. It adds `dh_plan_*` tools for plans in `docs/plans`, DuckDB sheet tools, logged command runs, and a QA gate with Biome, Knip, jscpd, dependency-cruiser, OSV-Scanner, Semgrep, Vitest and TypeScript.
 
