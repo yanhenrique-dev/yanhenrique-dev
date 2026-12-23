@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="180" viewBox="0 0 860 180" role="img" aria-label="development-harness: a plan-driven development harness plugin for OpenCode">
+<title>development-harness</title>
+<style>
+.ti{font:700 34px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#0c1f14}
+.sub{font:400 15px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#5c6b62}
+.eb{font:600 12px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#0b7a70;letter-spacing:3px}
+.chip{font:600 9px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#0c1f14}
+.chipb{fill:#0d8a7e;fill-opacity:.10;stroke:#0d8a7e;stroke-opacity:.34}
+.au{transform-box:fill-box;transform-origin:center;animation:au 12s ease-in-out infinite alternate}
+@keyframes au{0%{opacity:.5;transform:translateX(-20px) scale(.92)}100%{opacity:1;transform:translateX(26px) scale(1.08)}}
+.travel{opacity:0;animation:travel 9s linear infinite}
+@keyframes travel{0%{transform:translateX(0);opacity:0}4%{opacity:1}56%{transform:translateX(220px);opacity:1}60%{transform:translateX(220px);opacity:0}100%{transform:translateX(220px);opacity:0}}
+.m1{opacity:0;animation:m1 9s linear infinite}@keyframes m1{0%,4%{opacity:1}5%,88%{opacity:0}94%,100%{opacity:1}}
+.m2{opacity:0;animation:m2 9s linear infinite}@keyframes m2{0%,17%{opacity:1}18%,88%{opacity:0}94%,100%{opacity:1}}
+.m3{opacity:0;animation:m3 9s linear infinite}@keyframes m3{0%,30%{opacity:1}31%,88%{opacity:0}94%,100%{opacity:1}}
+.m4{opacity:0;animation:m4 9s linear infinite}@keyframes m4{0%,43%{opacity:1}44%,88%{opacity:0}94%,100%{opacity:1}}
+.m5{opacity:0;animation:m5 9s linear infinite}@keyframes m5{0%,56%{opacity:1}57%,88%{opacity:0}94%,100%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4faf9"/><stop offset="1" stop-color="#eef3f8"/></linearGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#0c1f14" fill-opacity=".08"/></pattern>
+<radialGradient id="glowA"><stop offset="0" stop-color="#0d9488" stop-opacity=".20"/><stop offset="1" stop-color="#0d9488" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowB"><stop offset="0" stop-color="#6366f1" stop-opacity=".14"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="860" height="180" rx="18"/></clipPath>
+<clipPath id="hwin"><rect x="506" y="26" width="286" height="128" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="860" height="180" rx="18" fill="url(#bg)"/>
+<rect width="860" height="180" fill="url(#dots)"/>
+<ellipse class="au" cx="130" cy="60" rx="260" ry="130" fill="url(#glowA)"/>
+<ellipse class="au" cx="760" cy="160" rx="240" ry="120" fill="url(#glowB)" style="animation-delay:-6s"/>
+<g transform="translate(14 0)">
+<rect x="506" y="26" width="286" height="128" rx="10" fill="#fbfefd" stroke="rgba(13,148,136,.32)"/>
+<g clip-path="url(#hwin)">
+  <rect x="520" y="36" width="8.5" height="10.5" rx="1.6" fill="none" stroke="#5e7c76" stroke-width="1"/>
+  <path d="M526 36l2.5 2.5" fill="none" stroke="#5e7c76" stroke-width="1"/>
+  <text x="533" y="44.6" font-family="'JetBrains Mono','Cascadia Code','Cascadia Mono',Consolas,ui-monospace,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="6" fill="#5e7c76">docs/plans/feature.md</text>
+  <text x="780" y="44.6" text-anchor="end" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.8" font-weight="700" fill="#0b7a70">8 agents · 17 skills</text>
+  <line x1="540" y1="82" x2="760" y2="82" stroke="rgba(94,124,118,.30)" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(540 82)"><circle r="10.5" fill="#0d9488"/><path d="M-4.2 0.4l2.9 2.9 5.4-6.2" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(595 82)"><circle r="10.5" fill="#0d9488"/><path d="M-4.2 0.4l2.9 2.9 5.4-6.2" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(650 82)"><circle r="10.5" fill="#0d9488"/><path d="M-4.2 0.4l2.9 2.9 5.4-6.2" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(705 82)"><circle r="10.5" fill="#0d9488"/><path d="M-4.2 0.4l2.9 2.9 5.4-6.2" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(760 82)"><circle r="10.5" fill="#0d9488"/><path d="M-4.2 0.4l2.9 2.9 5.4-6.2" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="m1" transform="translate(540 82)"><circle r="10.5" fill="#fbfefd" stroke="rgba(94,124,118,.30)" stroke-width="1.5"/><text y="2.2" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6.4" font-weight="700" fill="#5e7c76">1</text></g><g class="m2" transform="translate(595 82)"><circle r="10.5" fill="#fbfefd" stroke="rgba(94,124,118,.30)" stroke-width="1.5"/><text y="2.2" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6.4" font-weight="700" fill="#5e7c76">2</text></g><g class="m3" transform="translate(650 82)"><circle r="10.5" fill="#fbfefd" stroke="rgba(94,124,118,.30)" stroke-width="1.5"/><text y="2.2" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6.4" font-weight="700" fill="#5e7c76">3</text></g><g class="m4" transform="translate(705 82)"><circle r="10.5" fill="#fbfefd" stroke="rgba(94,124,118,.30)" stroke-width="1.5"/><text y="2.2" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6.4" font-weight="700" fill="#5e7c76">4</text></g><g class="m5" transform="translate(760 82)"><circle r="10.5" fill="#fbfefd" stroke="rgba(94,124,118,.30)" stroke-width="1.5"/><text y="2.2" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6.4" font-weight="700" fill="#5e7c76">5</text></g>
+  <text x="540" y="105" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6" font-weight="600" fill="#5e7c76">plan</text><text x="595" y="105" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6" font-weight="600" fill="#5e7c76">execute</text><text x="650" y="105" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6" font-weight="600" fill="#5e7c76">review</text><text x="705" y="105" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6" font-weight="600" fill="#5e7c76">verify</text><text x="760" y="105" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="6" font-weight="600" fill="#5e7c76">document</text>
+  <circle class="travel" cx="540" cy="82" r="3.4" fill="#0d9488"/>
+  <text x="520" y="132.4" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.8" font-weight="700" fill="#0b7a70">QA gate</text>
+  <rect x="559" y="121" width="40" height="17" rx="8.5" fill="none" stroke="rgba(94,124,118,.30)"/><text x="579.0" y="132.4" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.6" font-weight="600" fill="#5e7c76">Biome</text><rect x="604" y="121" width="40" height="17" rx="8.5" fill="none" stroke="rgba(94,124,118,.30)"/><text x="624.0" y="132.4" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.6" font-weight="600" fill="#5e7c76">Vitest</text><rect x="649" y="121" width="46" height="17" rx="8.5" fill="none" stroke="rgba(94,124,118,.30)"/><text x="672.0" y="132.4" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.6" font-weight="600" fill="#5e7c76">Semgrep</text><rect x="700" y="121" width="30" height="17" rx="8.5" fill="none" stroke="rgba(94,124,118,.30)"/><text x="715.0" y="132.4" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="5.6" font-weight="600" fill="#5e7c76">OSV</text>
+</g>
+</g>
+</g>
+<rect x=".5" y=".5" width="859" height="179" rx="17.5" fill="none" stroke="rgba(10,100,90,.18)"/>
+<text class="eb" x="42" y="48">OPENCODE V2 PLUGIN · TYPESCRIPT</text>
+<text class="ti" x="40" y="90">development-harness</text>
+<text class="sub" x="41" y="116">plan-driven loop · 8 agents · 17 skills · QA gate</text>
+<rect class="chipb" x="41" y="130" width="68" height="20" rx="10"/><text class="chip" x="75.0" y="143.3" text-anchor="middle">TypeScript</text><rect class="chipb" x="115" y="130" width="58" height="20" rx="10"/><text class="chip" x="144.0" y="143.3" text-anchor="middle">8 agents</text><rect class="chipb" x="179" y="130" width="63" height="20" rx="10"/><text class="chip" x="210.5" y="143.3" text-anchor="middle">17 skills</text>
+</svg>

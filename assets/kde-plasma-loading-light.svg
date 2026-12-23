@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="180" viewBox="0 0 860 180" role="img" aria-label="Cadê Plasma Loading: an animated splash screen for KDE Plasma 6">
+<title>Cadê Plasma Loading</title>
+<style>
+.ti{font:700 34px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#0c1f14}
+.sub{font:400 15px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#5c6b62}
+.eb{font:600 12px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#0b74c4;letter-spacing:3px}
+.chip{font:600 9px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#0c1f14}
+.chipb{fill:#0b74c4;fill-opacity:.10;stroke:#0b74c4;stroke-opacity:.34}
+.au{transform-box:fill-box;transform-origin:center;animation:au 12s ease-in-out infinite alternate}
+@keyframes au{0%{opacity:.5;transform:translateX(-20px) scale(.92)}100%{opacity:1;transform:translateX(26px) scale(1.08)}}
+.p1,.p2,.p3{transform-box:fill-box;transform-origin:center;animation:pop 2.5s ease-in-out infinite}
+.p2{animation-delay:.14s}.p3{animation-delay:.28s}
+@keyframes pop{0%,100%{transform:scale(1);opacity:1}45%{transform:scale(.82);opacity:.5}}
+.chev{animation:chev 2.5s cubic-bezier(.3,.7,.3,1) infinite}
+@keyframes chev{0%,100%{transform:translateX(0)}45%,60%{transform:translateX(7px)}}
+.prog{transform-box:fill-box;transform-origin:0 50%;animation:prog 2.5s linear infinite}
+@keyframes prog{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+.glowp{animation:gp 2.5s ease-in-out infinite}
+@keyframes gp{0%,100%{opacity:.8}45%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f8f9"/><stop offset="1" stop-color="#eef0f2"/></linearGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#0c1f14" fill-opacity=".08"/></pattern>
+<radialGradient id="glowA"><stop offset="0" stop-color="#1d99f3" stop-opacity=".16"/><stop offset="1" stop-color="#1d99f3" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowB"><stop offset="0" stop-color="#8d929b" stop-opacity=".16"/><stop offset="1" stop-color="#8d929b" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="860" height="180" rx="18"/></clipPath>
+<radialGradient id="cglow"><stop offset="0" stop-color="#ffffff" stop-opacity=".12"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect width="860" height="180" rx="18" fill="url(#bg)"/>
+<rect width="860" height="180" fill="url(#dots)"/>
+<ellipse class="au" cx="130" cy="60" rx="260" ry="130" fill="url(#glowA)"/>
+<ellipse class="au" cx="760" cy="160" rx="240" ry="120" fill="url(#glowB)" style="animation-delay:-6s"/>
+<g transform="translate(14 0)">
+<rect x="516" y="22" width="286" height="136" rx="10" fill="#050607" stroke="rgba(255,255,255,.14)"/>
+<ellipse cx="656" cy="90" rx="130" ry="62" fill="url(#cglow)"/>
+<text x="530" y="39" font-family="'JetBrains Mono','Cascadia Code','Cascadia Mono',Consolas,ui-monospace,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="5.6" fill="#6f7883" letter-spacing=".6">ksplash · kde plasma 6</text>
+<text x="788" y="39" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Cascadia Mono',Consolas,ui-monospace,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="5.6" fill="#6f7883" letter-spacing=".6">100 frames · 40 fps</text>
+<g fill="#f4f6f7">
+  <circle class="p1" cx="636" cy="56" r="5.5"/>
+  <circle class="p2" cx="620" cy="88" r="9"/>
+  <circle class="p3" cx="641" cy="121" r="12.5"/>
+</g>
+<g class="chev"><polygon points="688,42 750,88 688,134 666,116 714,88 666,60" fill="#f4f6f7"/></g>
+<rect x="542" y="146" width="260" height="2" rx="1" fill="#1c2024"/>
+<rect class="prog" x="542" y="146" width="260" height="2" rx="1" fill="#f4f6f7"/>
+</g>
+</g>
+<rect x=".5" y=".5" width="859" height="179" rx="17.5" fill="none" stroke="rgba(20,30,40,.16)"/>
+<text class="eb" x="42" y="48">KDE PLASMA 6 · SPLASH SCREEN · QML</text>
+<text class="ti" x="40" y="90">Cadê Plasma Loading</text>
+<text class="sub" x="41" y="116">a 100-frame splash animation — 2.5 s loop at 40 fps</text>
+<rect class="chipb" x="41" y="130" width="33" height="20" rx="10"/><text class="chip" x="57.5" y="143.3" text-anchor="middle">QML</text><rect class="chipb" x="80" y="130" width="58" height="20" rx="10"/><text class="chip" x="109.0" y="143.3" text-anchor="middle">Plasma 6</text><rect class="chipb" x="144" y="130" width="48" height="20" rx="10"/><text class="chip" x="168.0" y="143.3" text-anchor="middle">40 fps</text>
+</svg>
