@@ -1,11 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280" role="img" aria-label="Cadê Plasma Loading: a moving splash for Plasma 6. Logo → 100 frames → QML → Splash.">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200" role="img" aria-label="Cadê Plasma Loading: an animated splash screen for KDE Plasma 6">
 <title>Cadê Plasma Loading</title>
-<rect x=".5" y=".5" width="859" height="279" fill="#081320" stroke="rgba(255,255,255,.16)"/>
-<g transform="translate(706 68)" opacity=".85"><g fill="#7cc6ff"><circle cx="54" cy="18" r="4"/><circle cx="42" cy="46" r="7"/><circle cx="58" cy="76" r="9.5"/></g><path d="M70 12l26 38-26 38-10-10 16-28-16-28z" fill="none" stroke="#7cc6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
-<g transform="translate(44 31)" fill="#eef7ef"><circle cx="8.5" cy="4.6" r="2"/><circle cx="4.8" cy="11.2" r="3"/><circle cx="9" cy="18.4" r="4"/><polygon points="14,3.4 22.6,12 14,20.6 10.6,17.2 16.2,12 10.6,6.8"/></g>
-<text x="78" y="51" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="500" fill="#eef7ef">Cadê Plasma Loading</text>
-<text x="816" y="49" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Cascadia Mono',Consolas,ui-monospace,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="600" letter-spacing="1.9" fill="#57b8ff">KDE PLASMA 6 · QML</text>
-<text x="44" y="122" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="600" letter-spacing="-1.2" fill="#eef7ef" textLength="586" lengthAdjust="spacingAndGlyphs">A moving splash for Plasma 6.</text>
-<text x="44" y="154" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#9fb5a8"><tspan x="44" dy="0">100 transparent PNG frames on a 2.5 s loop at 40 fps, rendered from a tiny</tspan><tspan x="44" dy="20">browser script and played by a QML splash page over black. MIT, v1.0.0.</tspan></text>
-<rect x="44" y="218" width="63" height="34" fill="rgba(87,184,255,.10)" stroke="rgba(87,184,255,.44)" stroke-width="1"/><text x="75.5" y="240" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="500" fill="#eef7ef">Logo</text><path d="M115 235h12M123 230.5l5 4.5-5 4.5" fill="none" stroke="#57b8ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="133" y="218" width="109" height="34" fill="rgba(87,184,255,.10)" stroke="rgba(87,184,255,.44)" stroke-width="1"/><text x="187.5" y="240" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="500" fill="#eef7ef">100 frames</text><path d="M250 235h12M258 230.5l5 4.5-5 4.5" fill="none" stroke="#57b8ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="268" y="218" width="55" height="34" fill="rgba(87,184,255,.10)" stroke="rgba(87,184,255,.44)" stroke-width="1"/><text x="295.5" y="240" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="500" fill="#eef7ef">QML</text><path d="M331 235h12M339 230.5l5 4.5-5 4.5" fill="none" stroke="#57b8ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="349" y="218" width="78" height="34" fill="rgba(87,184,255,.10)" stroke="rgba(87,184,255,.44)" stroke-width="1"/><text x="388.0" y="240" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="500" fill="#eef7ef">Splash</text>
+<style>
+.ti{font:800 34px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;letter-spacing:-.7px;fill:#f0f6f1}
+.ds{font:400 15.5px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#b2c3b7}
+.mt{font:500 12.5px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#7f9487;letter-spacing:.1px}
+.p1,.p2,.p3{transform-box:fill-box;transform-origin:center;animation:pop 2.5s ease-in-out infinite}
+.p2{animation-delay:.14s}.p3{animation-delay:.28s}
+@keyframes pop{0%,100%{transform:scale(1);opacity:1}45%{transform:scale(.8);opacity:.45}}
+.chev{animation:chev 2.5s cubic-bezier(.3,.7,.3,1) infinite}
+@keyframes chev{0%,100%{transform:translateX(0)}45%,60%{transform:translateX(7px)}}
+.prog{transform-box:fill-box;transform-origin:0 50%;animation:prog 2.5s linear infinite}
+@keyframes prog{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs></defs>
+<rect x=".5" y=".5" width="859" height="199" rx="16" fill="#090b0d" stroke="rgba(255,255,255,.14)"/>
+<g>
+<rect x="474" y="26" width="312" height="148" rx="14" fill="#050607" stroke="rgba(255,255,255,.16)" stroke-width="1.5"/>
+<g fill="#f4f6f7">
+  <circle class="p1" cx="586" cy="62" r="6"/>
+  <circle class="p2" cx="570" cy="96" r="10.5"/>
+  <circle class="p3" cx="590" cy="130" r="14"/>
+</g>
+<g class="chev"><polygon points="650,50 702,100 650,150 632,132 684,100 632,68" fill="#f4f6f7"/></g>
+<rect x="502" y="158" width="256" height="3.5" rx="1.75" fill="rgba(255,255,255,.16)"/>
+<rect class="prog" x="502" y="158" width="256" height="3.5" rx="1.75" fill="#f4f6f7"/>
+</g>
+<rect x="44" y="36" width="38" height="38" rx="10" fill="#060708" stroke="rgba(255,255,255,.18)"/><g fill="#f4f6f7"><circle cx="56.5" cy="45.5" r="1.9"/><circle cx="52.5" cy="55.5" r="3"/><circle cx="57.5" cy="66" r="4"/></g><polygon points="64,44 76,55.5 64,67 59.5,62.5 67,55.5 59.5,48.5" fill="#f4f6f7"/>
+<text class="ti" x="43" y="106">Cadê Plasma Loading</text>
+<text class="ds" x="44" y="131"><tspan x="44" dy="0">A 100-frame animated splash screen for KDE</tspan><tspan x="44" dy="18.5">Plasma 6, rendered from a tiny browser script.</tspan></text>
+<text class="mt" x="44" y="170">v1.0.0, QML, Plasma 6, MIT</text>
 </svg>

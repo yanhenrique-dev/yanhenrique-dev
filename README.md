@@ -38,7 +38,7 @@ Just a young person who loves building things:
 <a href="https://github.com/yanhenrique-dev/OpenScrcpy">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/openscrcpy-dark.svg" />
-    <img src="assets/openscrcpy-light.svg" alt="OpenScrcpy: Android on your desktop" width="860" />
+    <img src="assets/openscrcpy-light.svg" alt="OpenScrcpy: mirror, control and use your Android device from the desktop" width="860" />
   </picture>
 </a>
 
@@ -57,7 +57,7 @@ Before you connect, it checks the phone's Android version, encoders and cameras,
 <a href="https://github.com/yanhenrique-dev/whatsplus-releases">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/whatsplus-dark.svg" />
-    <img src="assets/whatsplus-light.svg" alt="WhatsPlus: WhatsApp, written in Rust" width="860" />
+    <img src="assets/whatsplus-light.svg" alt="WhatsPlus: a native WhatsApp client for Linux, macOS and Windows" width="860" />
   </picture>
 </a>
 
@@ -74,7 +74,7 @@ The source stays private. Builds, checksums and update signatures are published 
 <a href="https://github.com/yanhenrique-dev/KernelCode">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/kernelcode-dark.svg" />
-    <img src="assets/kernelcode-light.svg" alt="KernelCode: a desktop app for OpenCode" width="860" />
+    <img src="assets/kernelcode-light.svg" alt="KernelCode: a desktop GUI for OpenCode sessions on Linux" width="860" />
   </picture>
 </a>
 
@@ -93,7 +93,7 @@ Projects keep sessions organized, with a file browser and diff review built in. 
 <a href="https://github.com/yanhenrique-dev/kde-plasma-loading">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/kde-plasma-loading-dark.svg" />
-    <img src="assets/kde-plasma-loading-light.svg" alt="Cadê Plasma Loading: a moving splash for Plasma 6" width="860" />
+    <img src="assets/kde-plasma-loading-light.svg" alt="Cadê Plasma Loading: an animated splash screen for KDE Plasma 6" width="860" />
   </picture>
 </a>
 
@@ -110,7 +110,7 @@ All the frames come from the small browser renderer in `source/` (`render-loop.h
 <a href="https://github.com/yanhenrique-dev/development-harness">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/development-harness-dark.svg" />
-    <img src="assets/development-harness-light.svg" alt="development-harness: 8 agents working from a plan" width="860" />
+    <img src="assets/development-harness-light.svg" alt="development-harness: a plan-driven development harness plugin for OpenCode" width="860" />
   </picture>
 </a>
 

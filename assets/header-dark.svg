@@ -1,11 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-label="Yan Henridev: a young person who loves building things">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Yan Henridev, a young person who loves building things">
 <title>Yan Henridev</title>
-<rect x=".5" y=".5" width="899" height="359" fill="#0c1410" stroke="rgba(255,255,255,.16)"/>
-<g transform="translate(68 52)"><g stroke="rgba(0,0,0,.30)" stroke-width=".9" stroke-linejoin="round"><polygon points="-11,5.6 -2,10 -11,14.4 -20,10" fill="#fff06a"/><polygon points="-20,10 -11,14.4 -11,24.4 -20,20" fill="#ffdf00"/><polygon points="-2,10 -11,14.4 -11,24.4 -2,20" fill="#cfae00"/></g><g stroke="rgba(0,0,0,.30)" stroke-width=".9" stroke-linejoin="round"><polygon points="11,5.6 20,10 11,14.4 2,10" fill="#7096ff"/><polygon points="2,10 11,14.4 11,24.4 2,20" fill="#3767ea"/><polygon points="20,10 11,14.4 11,24.4 20,20" fill="#163ca3"/></g><g stroke="rgba(0,0,0,.30)" stroke-width=".9" stroke-linejoin="round"><polygon points="0,-8.4 9,-4 0,0.40000000000000036 -9,-4" fill="#4ddc84"/><polygon points="-9,-4 0,0.40000000000000036 0,10.4 -9,6" fill="#14b555"/><polygon points="9,-4 0,0.40000000000000036 0,10.4 9,6" fill="#0a7a38"/></g></g>
-<text x="92" y="60" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="500" fill="#eef7ef">Yan Henridev</text>
-<text x="844" y="57" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Cascadia Mono',Consolas,ui-monospace,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="600" letter-spacing="1.9" fill="#3ddc84">YCORP · BRASIL</text>
-<text font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="58" font-weight="600" letter-spacing="-1.6" fill="#eef7ef"><tspan x="54" y="140" textLength="500" lengthAdjust="spacingAndGlyphs">A young person who</tspan><tspan x="54" y="200" textLength="612" lengthAdjust="spacingAndGlyphs">loves building things.</tspan></text>
-<text x="56" y="240" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#9fb5a8"><tspan x="56" dy="0">Android on the desktop, a native WhatsApp client and a GUI for OpenCode.</tspan><tspan x="56" dy="23">Mostly Rust and TypeScript, with C++ and Qt when a desktop wants to feel native.</tspan></text>
-<rect x="56" y="292" width="63" height="34" fill="rgba(61,220,132,.10)" stroke="rgba(61,220,132,.44)" stroke-width="1"/><text x="87.5" y="314" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="500" fill="#eef7ef">Rust</text><path d="M127 309h12M135 304.5l5 4.5-5 4.5" fill="none" stroke="#3ddc84" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="145" y="292" width="109" height="34" fill="rgba(61,220,132,.10)" stroke="rgba(61,220,132,.44)" stroke-width="1"/><text x="199.5" y="314" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="500" fill="#eef7ef">TypeScript</text><path d="M262 309h12M270 304.5l5 4.5-5 4.5" fill="none" stroke="#3ddc84" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="280" y="292" width="94" height="34" fill="rgba(61,220,132,.10)" stroke="rgba(61,220,132,.44)" stroke-width="1"/><text x="327.0" y="314" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="500" fill="#eef7ef">C++ / Qt</text><path d="M382 309h12M390 304.5l5 4.5-5 4.5" fill="none" stroke="#3ddc84" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="400" y="292" width="70" height="34" fill="rgba(61,220,132,.10)" stroke="rgba(61,220,132,.44)" stroke-width="1"/><text x="435.0" y="314" text-anchor="middle" font-family="'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="500" fill="#eef7ef">Linux</text>
-<text x="844" y="313" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Cascadia Mono',Consolas,ui-monospace,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="600" letter-spacing="1.9" fill="#9fb5a8">GITHUB.COM/YANHENRIQUE-DEV</text>
+<style>
+.name{font:800 76px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;letter-spacing:-2px;fill:#eef7ef;stroke:#1fc35c;stroke-width:1.6;stroke-dasharray:760;stroke-dashoffset:0;animation:draw 3.2s cubic-bezier(.4,0,.2,1) both}
+@keyframes draw{0%{stroke-dashoffset:760;fill-opacity:0}60%{stroke-dashoffset:0;fill-opacity:0}100%{stroke-dashoffset:0;fill-opacity:1}}
+.chip{font:500 13px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#8fa898;letter-spacing:.2px}
+.ln{stroke:#1fc35c;stroke-opacity:.45}
+.url{font:500 12.5px 'Outfit','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#8fa898;letter-spacing:.2px}
+.tag{font:500 18px 'JetBrains Mono','Cascadia Code','Cascadia Mono',Consolas,ui-monospace,'SF Mono',Menlo,'DejaVu Sans Mono',monospace;fill:#eef7ef}
+.pr{font:700 18px 'JetBrains Mono','Cascadia Code','Cascadia Mono',Consolas,ui-monospace,'SF Mono',Menlo,'DejaVu Sans Mono',monospace;fill:#1fc35c}
+.caret{fill:#ffdf00;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.float{transform-box:fill-box;transform-origin:center;animation:float 6s ease-in-out infinite alternate}
+@keyframes float{0%{transform:translateY(3px)}100%{transform:translateY(-3px)}}
+.tw0{transform-box:fill-box;transform-origin:0 0;animation:tw0 12s steps(30,end) infinite}
+.tw1{transform-box:fill-box;transform-origin:0 0;animation:tw1 12s steps(27,end) infinite}
+.tw2{transform-box:fill-box;transform-origin:0 0;animation:tw2 12s steps(27,end) infinite}
+.tw1{transform:scaleX(0)}.tw2{transform:scaleX(0)}.cm1{opacity:0}.cm2{opacity:0}
+@keyframes tw0{0%{transform:scaleX(0)}12.00%{transform:scaleX(1)}27.33%{transform:scaleX(1)}31.33%{transform:scaleX(0)}100%{transform:scaleX(0)}}.cm0{animation:cm0 12s steps(30,end) infinite}@keyframes cm0{0%{transform:translateX(-432.0px);opacity:1}12.00%{transform:translateX(0);opacity:1}27.33%{transform:translateX(0);opacity:1}31.33%{transform:translateX(-432.0px);opacity:1}31.34%{opacity:0}100%{transform:translateX(-432.0px);opacity:0}}
+@keyframes tw1{0%{transform:scaleX(0)}33.33%{transform:scaleX(0)}45.33%{transform:scaleX(1)}60.67%{transform:scaleX(1)}64.67%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.cm1{animation:cm1 12s steps(27,end) infinite}@keyframes cm1{0%{transform:translateX(-388.8px);opacity:0}33.32%{transform:translateX(-388.8px);opacity:0}33.33%{transform:translateX(-388.8px);opacity:1}45.33%{transform:translateX(0);opacity:1}60.67%{transform:translateX(0);opacity:1}64.67%{transform:translateX(-388.8px);opacity:1}64.68%{opacity:0}100%{transform:translateX(-388.8px);opacity:0}}
+@keyframes tw2{0%{transform:scaleX(0)}66.67%{transform:scaleX(0)}78.67%{transform:scaleX(1)}94.00%{transform:scaleX(1)}98.00%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+.cm2{animation:cm2 12s steps(27,end) infinite}@keyframes cm2{0%{transform:translateX(-399.6px);opacity:0}66.66%{transform:translateX(-399.6px);opacity:0}66.67%{transform:translateX(-399.6px);opacity:1}78.67%{transform:translateX(0);opacity:1}94.00%{transform:translateX(0);opacity:1}98.00%{transform:translateX(-399.6px);opacity:1}98.01%{opacity:0}100%{transform:translateX(-399.6px);opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="hcard"><rect width="900" height="260" rx="16"/></clipPath>
+<clipPath id="hflag"><rect x="828" y="39" width="36" height="24" rx="4"/></clipPath>
+<clipPath id="tc0"><rect class="tw0" x="300" y="172" width="432.0" height="26"/></clipPath><clipPath id="tc1"><rect class="tw1" x="300" y="172" width="388.8" height="26"/></clipPath><clipPath id="tc2"><rect class="tw2" x="300" y="172" width="399.6" height="26"/></clipPath>
+</defs>
+<g clip-path="url(#hcard)">
+<rect width="900" height="260" rx="16" fill="#0c1410"/>
+<ellipse cx="160" cy="205" rx="62" ry="6" fill="#000000" opacity=".45"/>
+<g class="float"><g stroke="rgba(0,0,0,.30)" stroke-width="1" stroke-linejoin="round"><polygon points="111,130 145,146 111,162 77,146" fill="#fff06a"/><polygon points="77,146 111,162 111,196 77,180" fill="#ffdf00"/><polygon points="145,146 111,162 111,196 145,180" fill="#cfae00"/></g><g stroke="rgba(0,0,0,.30)" stroke-width="1" stroke-linejoin="round"><polygon points="209,130 243,146 209,162 175,146" fill="#7096ff"/><polygon points="175,146 209,162 209,196 175,180" fill="#3767ea"/><polygon points="243,146 209,162 209,196 243,180" fill="#163ca3"/></g><g stroke="rgba(0,0,0,.30)" stroke-width="1" stroke-linejoin="round"><polygon points="160,56 194,72 160,88 126,72" fill="#4ddc84"/><polygon points="126,72 160,88 160,122 126,106" fill="#14b555"/><polygon points="194,72 160,88 160,122 194,106" fill="#0a7a38"/></g></g>
+<g clip-path="url(#hflag)">
+<rect x="828" y="39" width="36" height="24" fill="#009739"/>
+<polygon points="846,42 865,51 846,60 827,51" fill="#ffdf00"/>
+<circle cx="846" cy="51" r="5.4" fill="#002776"/>
+<rect x="838.6" y="49.7" width="14.8" height="2.6" fill="#ffffff" transform="rotate(-10 846 51)"/>
+</g>
+<rect x="828.5" y="39.5" width="35" height="23" rx="3.5" fill="none" stroke="#eef7ef" stroke-opacity=".22"/>
+</g>
+<rect x=".5" y=".5" width="899" height="259" rx="15.5" fill="none" stroke="rgba(255,255,255,.16)"/>
+<text class="chip" x="300" y="56">Yan Henridev, yanhenrique-dev, mryofc</text>
+<text class="name" x="294" y="138" textLength="472" lengthAdjust="spacingAndGlyphs">Yan Henridev</text>
+<line class="ln" x1="300" y1="158" x2="840" y2="158"/>
+<text class="pr" x="276" y="190">&gt;</text>
+<text class="tag" x="300" y="190" textLength="432.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#tc0)">a young person who loves building things</text><text class="tag" x="300" y="190" textLength="388.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#tc1)">Rust · TypeScript · C++ / Qt · Linux</text><text class="tag" x="300" y="190" textLength="399.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#tc2)">building OpenScrcpy, WhatsPlus &amp; more</text>
+<g class="cm0"><rect class="caret" x="738.0" y="174" width="8" height="19" rx="1.5"/></g><g class="cm1"><rect class="caret" x="694.8" y="174" width="8" height="19" rx="1.5"/></g><g class="cm2"><rect class="caret" x="705.6" y="174" width="8" height="19" rx="1.5"/></g>
+<text class="url" x="860" y="234" text-anchor="end">github.com/yanhenrique-dev</text>
 </svg>
