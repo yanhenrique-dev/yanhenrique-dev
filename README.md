@@ -11,7 +11,7 @@
   <a href="https://github.com/yanhenrique-dev">@yanhenrique-dev</a>
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="900" /></p>
 
 ```
 yan; Yan Henridev; Yan Henrique; yanhenrique-dev; mryofc; wtv
@@ -25,7 +25,13 @@ Just a young person who loves building things:
 - Mostly Rust and TypeScript these days. I pick C++ / Qt when a desktop app needs to feel native, and I still write HTML, CSS and the occasional bit of Luau
 - Three things take most of my time: **OpenScrcpy** (Android on the desktop), **WhatsPlus** (a native WhatsApp client) and **KernelCode** (an OpenCode GUI for Linux)
 
----
+### Toolbox
+
+<p>
+  <img src="https://skillicons.dev/icons?i=rust,ts,js,cpp,qt,lua,tauri,react,html,css,linux,git" alt="tech stack" />
+</p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="900" /></p>
 
 ### Projects
 
@@ -120,13 +126,13 @@ The loop has five steps: plan, execute in phases, review, verify and document. P
 
 > More at **[github.com/yanhenrique-dev](https://github.com/yanhenrique-dev)**
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="900" /></p>
 
 ### Elsewhere
 
 <p>
-  <a href="https://x.com/Yanhenriqueofc"><img src="https://img.shields.io/badge/X-@Yanhenriqueofc-262626?style=flat-square&labelColor=0a0a0a&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:yanhenriquedev@gmail.com"><img src="https://img.shields.io/badge/email-yanhenriquedev@gmail.com-262626?style=flat-square&labelColor=0a0a0a&logo=gmail&logoColor=white" alt="email" /></a>
+  <a href="https://x.com/Yanhenriqueofc"><img src="https://img.shields.io/badge/X-@Yanhenriqueofc-0c1f14?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:yanhenriquedev@gmail.com"><img src="https://img.shields.io/badge/email-yanhenriquedev@gmail.com-007a2f?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
 </p>
 
 ### Downloads
@@ -143,12 +149,12 @@ The loop has five steps: plan, execute in phases, review, verify and document. P
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=yanhenrique-dev&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=ffffff&icon_color=ffffff&text_color=ffffff&ring_color=ffffff" />
-    <img src="https://github-stats-extended.vercel.app/api?username=yanhenrique-dev&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=0a0a0a&icon_color=0a0a0a&text_color=0a0a0a&ring_color=0a0a0a" alt="github stats" height="150" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=yanhenrique-dev&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=1fc35c&icon_color=ffdf00&text_color=eef7ef&ring_color=1fc35c" />
+    <img src="https://github-stats-extended.vercel.app/api?username=yanhenrique-dev&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=007a2f&icon_color=007a2f&text_color=0c1f14&ring_color=009739" alt="github stats" height="150" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=yanhenrique-dev&layout=compact&hide_border=true&hide_title=true&langs_count=8&bg_color=00000000&title_color=ffffff&text_color=ffffff" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=yanhenrique-dev&layout=compact&hide_border=true&hide_title=true&langs_count=8&bg_color=00000000&title_color=0a0a0a&text_color=0a0a0a" alt="top languages" height="150" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=yanhenrique-dev&layout=compact&hide_border=true&hide_title=true&langs_count=8&bg_color=00000000&title_color=1fc35c&text_color=eef7ef" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=yanhenrique-dev&layout=compact&hide_border=true&hide_title=true&langs_count=8&bg_color=00000000&title_color=007a2f&text_color=0c1f14" alt="top languages" height="150" />
   </picture>
 </p>
 
