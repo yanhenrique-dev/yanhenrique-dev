@@ -94,23 +94,6 @@ Projects keep sessions organized with a file browser and diff review, git worktr
 
 <br/>
 
-<a href="https://github.com/yanhenrique-dev/QtScrcpyKde">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/qtscrcpy-kde-dark.svg" />
-    <img src="assets/qtscrcpy-kde-light.svg" alt="QtScrcpy KDE: Android mirroring for KDE Plasma 6 and Wayland, in Brazilian Portuguese" width="860" />
-  </picture>
-</a>
-
-#### [QtScrcpy KDE](https://github.com/yanhenrique-dev/QtScrcpyKde)
-
-A fork of [QtScrcpy](https://github.com/barry-ran/QtScrcpy) focused on KDE Plasma 6, real Wayland and a 100% Brazilian Portuguese experience. It keeps the original's lightness — USB or Wi-Fi mirroring, 30–60 fps, multi-device control, audio, key mapping — and fixes what modern Linux desktops ran into.
-
-223 translated strings with live switching between PT-BR, EN, ZH, JP, KO and PT-PT; a theme that follows Breeze (System / Light / Dark) and reacts to `colorSchemeChanged`; XDG config that persists inside the AppImage; native Wayland with `xdg-desktop-portal` and KWin gestures; C++17 with `Dialog` split into widgets; a translated `.desktop` file and validated AppStream metadata. Qt 6.5+, CMake / Ninja, Apache-2.0.
-
-<sub>[source](https://github.com/yanhenrique-dev/QtScrcpyKde) · [upstream](https://github.com/barry-ran/QtScrcpy) · [telegram](https://t.me/+Ylf_5V_rDCMyODQ1)</sub>
-
-<br/>
-
 <a href="https://github.com/yanhenrique-dev/kde-plasma-loading">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/kde-plasma-loading-dark.svg" />
