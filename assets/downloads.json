@@ -1,9 +1,10 @@
 {
-  "total": 878,
+  "total": 954,
   "repositories": {
-    "KernelCode": 373,
+    "GithubRepo-sync": 8,
+    "KernelCode": 407,
     "OpenScrcpy": 340,
-    "kde-plasma-loading": 2,
-    "whatsplus-releases": 163
+    "kde-plasma-loading": 3,
+    "whatsplus-releases": 196
   }
 }
