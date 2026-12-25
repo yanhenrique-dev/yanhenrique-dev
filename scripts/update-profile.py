@@ -25,6 +25,11 @@ UPDATES = {
         ('assets/kernelcode-light.svg', r'v\d+(?:\.\d+)+, Tauri 2', 'v{v}, Tauri 2'),
         ('assets/kernelcode-dark.svg', r'v\d+(?:\.\d+)+, Tauri 2', 'v{v}, Tauri 2'),
     ],
+    'RepoDeck': [
+        ('README.md', r'\*\*\d+(?:\.\d+)+\*\* is the latest RepoDeck release\.', '**{v}** is the latest RepoDeck release.'),
+        ('assets/repodeck-light.svg', r'v\d+(?:\.\d+)+, Rust \+ GPUI Kit', 'v{v}, Rust + GPUI Kit'),
+        ('assets/repodeck-dark.svg', r'v\d+(?:\.\d+)+, Rust \+ GPUI Kit', 'v{v}, Rust + GPUI Kit'),
+    ],
     'kde-plasma-loading': [
         ('assets/kde-plasma-loading-light.svg', r'v\d+(?:\.\d+)+, QML, Plasma 6', 'v{v}, QML, Plasma 6'),
         ('assets/kde-plasma-loading-dark.svg', r'v\d+(?:\.\d+)+, QML, Plasma 6', 'v{v}, QML, Plasma 6'),

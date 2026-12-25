@@ -23,7 +23,7 @@ Just a young person who loves building things:
 
 - Developer from Brazil, building my stuff under **Ycorp**
 - Mostly Rust and TypeScript these days. I pick C++ / Qt when a desktop app needs to feel native, and I still write HTML, CSS and the occasional bit of Luau
-- Three things take most of my time: **OpenScrcpy** (Android on the desktop), **WhatsPlus** (a native WhatsApp client) and **KernelCode** (an OpenCode GUI for Linux)
+- Things that take most of my time: **OpenScrcpy** (Android on the desktop), **WhatsPlus** (a native WhatsApp client), **KernelCode** (an OpenCode GUI for Linux) and **RepoDeck** (a local GitHub repo updater in Rust + GPUI Kit)
 
 ### Toolbox
 
@@ -87,6 +87,23 @@ Projects keep sessions organized, with a file browser and diff review built in. 
 **0.21.1** is out. It's still early: Monos and remote sessions are experimental. You need OpenCode v2 (2.4.2 is the tested release) and Wayland. MITNC-1.0.
 
 <sub>[download](https://github.com/yanhenrique-dev/KernelCode/releases/latest) · [source](https://github.com/yanhenrique-dev/KernelCode) · [appearance docs](https://github.com/yanhenrique-dev/KernelCode/blob/main/docs/appearance.md)</sub>
+
+<br/>
+
+<a href="https://github.com/yanhenrique-dev/RepoDeck">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/repodeck-dark.svg" />
+    <img src="assets/repodeck-light.svg" alt="RepoDeck: local GitHub repo updater for ZIP copies with backup and rollback" width="860" />
+  </picture>
+</a>
+
+#### [RepoDeck](https://github.com/yanhenrique-dev/RepoDeck)
+
+A local updater for GitHub repositories downloaded as ZIP. It scans a folder, detects each repo's owner from naming conventions or metadata, checks the mapped branch against GitHub, downloads the archive pinned to the verified commit and swaps it in with a backup and one-click rollback. There's also an optional ZIP-only mode, map suggestions from the GitHub Search API and a live activity log.
+
+Built with Rust and GPUI Kit for the native desktop app, plus an Axum server that keeps the v1 HTTP contract and shares the same `.ghreposync/` state with the legacy Python/JS version. Linux, macOS and Windows. **2.1.0** is the latest RepoDeck release. MIT.
+
+<sub>[releases](https://github.com/yanhenrique-dev/RepoDeck/releases/latest) · [source](https://github.com/yanhenrique-dev/RepoDeck) · [migration](https://github.com/yanhenrique-dev/RepoDeck/blob/master/docs/MIGRATION-v2.md)</sub>
 
 <br/>
 
