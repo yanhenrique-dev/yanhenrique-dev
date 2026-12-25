@@ -1,0 +1,36 @@
+name: Update profile versions
+
+on:
+  schedule:
+    - cron: '47 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-version-updater
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Sync project versions into README and card SVGs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/update-profile.py
+      - name: Save changes
+        run: |
+          git add README.md assets/openscrcpy-*.svg assets/whatsplus-*.svg assets/kernelcode-*.svg assets/kde-plasma-loading-*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name yanhenrique-dev
+          git config user.email 228758946+yanhenrique-dev@users.noreply.github.com
+          git commit -m "Update project versions"
+          git push

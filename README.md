@@ -65,7 +65,7 @@ Before you connect, it checks the phone's Android version, encoders and cameras,
 
 A native WhatsApp client for Linux, macOS and Windows, written in Rust with egui, fastframe and whatsapp-rust. It's a personal fork of ZapFast Plus, which is itself a fork of [ZapFast](https://github.com/crmne/zapfast) by Carmine Paolino. The fork adds options like ghost mode, last seen freeze, anti-delete, preserved view-once media, scheduled messages, auto-replies, a download manager and per-chat wallpapers. Chats are stored with SQLCipher and the key lives in the OS keyring.
 
-The source stays private. Builds, checksums and update signatures are published in [whatsplus-releases](https://github.com/yanhenrique-dev/whatsplus-releases), with **0.33.0** as the current build. I'm not affiliated with WhatsApp, Meta, ZapFast or ZapFast Plus, so use it at your own risk.
+The source stays private. Builds, checksums and update signatures are published in [whatsplus-releases](https://github.com/yanhenrique-dev/whatsplus-releases), with **0.38.0** as the current build. I'm not affiliated with WhatsApp, Meta, ZapFast or ZapFast Plus, so use it at your own risk.
 
 <sub>[download](https://github.com/yanhenrique-dev/whatsplus-releases/releases/latest) · [release repo](https://github.com/yanhenrique-dev/whatsplus-releases) · [whatsapp-rust](https://github.com/oxidezap/whatsapp-rust)</sub>
 
