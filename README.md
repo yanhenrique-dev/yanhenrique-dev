@@ -48,7 +48,7 @@ Android on your desktop. Mirror the screen, use the phone as a webcam, open a vi
 
 Before you connect, it checks the phone's Android version, encoders and cameras, so modes the device can't do are disabled with a reason instead of breaking halfway through. Wireless pairing keeps a history, keyboard and mouse can go over HID/OTG (including a control-only Pure HID mode), and on Linux the phone's mic can show up as a virtual input for OBS or Discord, with optional RNNoise filtering. There's also audio routing for the mirrored session, drag and drop for APKs and files, a tray icon, notifications, one-click adb/scrcpy setup with checksum checks, and signed AppImage updates. The interface is translated into eight languages.
 
-**2.6.2** is the current release. Linux gets the most attention (tray, virtual microphone, signed in-app updates). macOS and Windows have the full capture and control UI, and the update dialog links straight to the right package. MITNC-1.0.
+**2.7.2** is the current release. Linux gets the most attention (tray, virtual microphone, signed in-app updates). macOS and Windows have the full capture and control UI, and the update dialog links straight to the right package. MITNC-1.0.
 
 <sub>[releases](https://github.com/yanhenrique-dev/OpenScrcpy/releases/latest) · [source](https://github.com/yanhenrique-dev/OpenScrcpy) · [donate](https://pt.liberapay.com/mryofc/)</sub>
 
@@ -65,7 +65,7 @@ Before you connect, it checks the phone's Android version, encoders and cameras,
 
 A native WhatsApp client for Linux, macOS and Windows, written in Rust with egui, fastframe and whatsapp-rust. It's a personal fork of ZapFast Plus, which is itself a fork of [ZapFast](https://github.com/crmne/zapfast) by Carmine Paolino. The fork adds options like ghost mode, last seen freeze, anti-delete, preserved view-once media, scheduled messages, auto-replies, a download manager and per-chat wallpapers. Chats are stored with SQLCipher and the key lives in the OS keyring.
 
-The source stays private. Builds, checksums and update signatures are published in [whatsplus-releases](https://github.com/yanhenrique-dev/whatsplus-releases), with **0.38.0** as the current build. I'm not affiliated with WhatsApp, Meta, ZapFast or ZapFast Plus, so use it at your own risk.
+The source stays private. Builds, checksums and update signatures are published in [whatsplus-releases](https://github.com/yanhenrique-dev/whatsplus-releases), with **0.39.3** as the current build. I'm not affiliated with WhatsApp, Meta, ZapFast or ZapFast Plus, so use it at your own risk.
 
 <sub>[download](https://github.com/yanhenrique-dev/whatsplus-releases/releases/latest) · [release repo](https://github.com/yanhenrique-dev/whatsplus-releases) · [whatsapp-rust](https://github.com/oxidezap/whatsapp-rust)</sub>
 
