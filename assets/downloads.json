@@ -1,11 +1,11 @@
 {
-  "total": 1259,
+  "total": 1314,
   "repositories": {
-    "KernelCode": 439,
+    "KernelCode": 477,
     "OpenScrcpy": 385,
     "RepoDeck": 22,
+    "SpecRust": 38,
     "kde-plasma-loading": 5,
-    "spectacle-rust": 38,
-    "whatsplus-releases": 370
+    "whatsplus-releases": 387
   }
 }
